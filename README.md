@@ -1,105 +1,119 @@
 <div align="center">
-  <img src="assets/mr-r00tx-avatar.gif" width="170" alt="MR-R00TX animated cyber avatar" />
-  <h1>MR-R00TX // AOC 2026 SIDE QUESTS</h1>
-  <p><strong>TryHackMe Advent of Cyber 2026 · Side Quest Write-ups & Walkthroughs</strong></p>
-  <p>
-    <img src="https://img.shields.io/badge/FOCUS-Offensive%20Security-00c853?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Offensive Security" />
-    <img src="https://img.shields.io/badge/PLATFORM-TryHackMe-e60000?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
-    <img src="https://img.shields.io/badge/EVENT-Advent%20of%20Cyber%202026-111827?style=for-the-badge" alt="Advent of Cyber 2026" />
-    <img src="https://img.shields.io/badge/NOTES-Field%20Documentation-2563eb?style=for-the-badge&logo=markdown&logoColor=white" alt="Field documentation" />
-  </p>
-  <p><em>Think. Enumerate. Understand. Exploit. Document.</em></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a1a0a,100:00ff41&height=200&section=header&text=AoC%202026%20Side%20Quests&fontSize=44&fontColor=00ff41&animation=fadeIn&fontAlignY=36&desc=TryHackMe%20Walkthroughs%20by%20MR-R00TX&descAlignY=58&descColor=ffffff" width="100%" alt="AoC 2026 Side Quests"/>
+
+<img src="mr_r00tx_github_avatar.gif" width="200" alt="MR-R00TX"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=700&lines=root%40security-crown%3A~%23+whoami;MD.Munna+%7C+MR-R00TX;Red+Teaming+%7C+CTF+%7C+Bug+Bounty;Think.+Enumerate.+Exploit.+Document." alt="Typing intro"/>
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-MR.R00TX-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/MR.R00TX)
+[![GitHub](https://img.shields.io/badge/GitHub-MR--R00TX-181717?style=for-the-badge&logo=github)](https://github.com/MR-R00TX)
+[![Security Crown](https://img.shields.io/badge/Security_Crown-Co--Founder_%26_CTO-D00000?style=for-the-badge)](https://seccrown.com)
+[![THM Writeups](https://img.shields.io/badge/More-TryHackMe_Writeups-00c853?style=for-the-badge&logo=github)](https://github.com/MR-R00TX/TryHackMe)
+
+[About](#-whoami) • [Stats](#-tryhackme-stats) • [Quests](#%EF%B8%8F-quest-log) • [Certificates](#-tryhackme-certificates) • [More Writeups](#-more-writeups)
+
 </div>
 
 ---
 
-## `whoami` — Meet the Author
+## 🕶️ `whoami`
 
-**MD.Munna** · **MR-R00TX** · he/him  
-🛡️ **Cybersecurity Researcher & Pentester** · ⚡ **Co-Founder & CTO @ Security Crown**  
-🔴 **Red Teaming** · 🏆 **CTF Player** · 🔍 **Bug Bounty Hunter**
-
-I'm **MD.Munna**, also known in the security community as **MR-R00TX**. I am a cybersecurity researcher and pentester focused on offensive security, red-team operations, practical security testing, and continuous hands-on learning. As the **Co-Founder & CTO of [Security Crown](https://seccrown.com)**, I work toward building practical security skills and delivering security-focused solutions.
-
-I believe in learning by doing: investigate the environment, understand the underlying weakness, validate the result, and document the process so that others can learn from it too.
-
-**GitHub:** [@MR-R00TX](https://github.com/MR-R00TX)  
-**Organization:** [Security Crown](https://seccrown.com)
-
----
-
-## `cat about.txt` — About This Repository
-
-This repository contains my notes, technical walkthroughs, and write-ups for the **TryHackMe Advent of Cyber 2026 Side Quests**.
-
-The goal is to keep each solution understandable, reproducible, and useful as a learning resource. Write-ups are documented challenge by challenge as the investigation and validation are completed.
-
-### What each write-up aims to include
-
-- **Challenge overview** — objective, scope, and relevant clues.
-- **Enumeration** — the observations and commands used to understand the target.
-- **Analysis** — how the important findings connect to the challenge.
-- **Exploitation / solution path** — the validated steps, with commands where useful.
-- **Flags and verification** — challenge results, with sensitive values handled appropriately.
-- **Key takeaways** — what the challenge teaches and what to remember.
-
-> **Learning note:** Commands and results may vary with the active lab instance. Read each step, understand what it does, and adapt only where the challenge environment requires it.
-
----
-
-## `ls side-quests/` — Challenge Index
-
-| Challenge | Title |
-|:--|:--|
-| **SQ1** | The Unwinnable Game |
-| **SQ2** | Box Office |
-| **SQ3** | Doctors Orders |
-| **SQ4** | Hand-Me-Down |
-| **SQ5** | Silent Night |
-| **SQ6** | The Matryoshka |
-| **SQ8** | The Stream |
-
-The index will be expanded as the remaining challenge details and individual write-ups are added.
-
----
-
-## `tree` — Suggested Repository Layout
-
-```text
-aoc-2026-side-quests/
-├── assets/
-│   └── mr-r00tx-avatar.gif
-├── SQ1-The-Unwinnable-Game/
-│   └── README.md
-├── SQ2-Box-Office/
-│   └── README.md
-├── SQ3-Doctors-Orders/
-│   └── README.md
-├── SQ4-Hand-Me-Down/
-│   └── README.md
-├── SQ5-Silent-Night/
-│   └── README.md
-├── SQ6-The-Matryoshka/
-│   └── README.md
-├── SQ8-The-Stream/
-│   └── README.md
-└── README.md
+```yaml
+name     : MD.Munna
+alias    : MR-R00TX
+pronouns : he/him
+roles:
+  - 🛡️ Cybersecurity Researcher & Pentester
+  - ⚡ Co-Founder & CTO @ Security Crown
+  - 🔴 Red Teaming
+  - 🏆 CTF Player
+  - 🔍 Bug Bounty Hunter
+motto    : "Understand the root cause, not just the flag."
 ```
 
-Each challenge folder can contain its own step-by-step walkthrough, screenshots, and supporting notes. The root README serves as the project index.
+## 📊 TryHackMe Stats
 
----
+<div align="center">
 
-## `rules-of-engagement` — Responsible Use
+| 🏅 Level | 🔥 Streak | 🏆 Rank | 🎯 Points | 🚪 Rooms | 🎖️ Badges |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **14 [0xE] Guardian** | **203** | **10,005** | **37,037** | **306** | **29** |
 
-All practical testing documented here is intended for **TryHackMe rooms, authorized labs, CTFs, and other environments where testing is explicitly permitted**. Do not use these techniques against systems you do not own or have permission to assess.
+<sub>Snapshot: December 2026</sub>
 
-The content is shared for cybersecurity education, research, and knowledge sharing.
+</div>
+
+## 🗺️ Quest Log
+
+| ID | Side Quest | Writeup |
+|:--:|:-----------|:-------:|
+| `SQ1` | **The Unwinnable Game** | ⏳ Coming soon |
+| `SQ2` | **Box Office** | ⏳ Coming soon |
+| `SQ3` | **Doctors Orders** | ⏳ Coming soon |
+| `SQ4` | **Hand-Me-Down** | ⏳ Coming soon |
+| `SQ5` | **Silent Night** | ⏳ Coming soon |
+| `SQ6` | **The Matryoshka** | ⏳ Coming soon |
+| `SQ8` | **The Stream** | ⏳ Coming soon |
+
+## 🧬 Writeup Format
+
+```mermaid
+graph LR
+    A[📋 Overview] --> B[🔎 Recon]
+    B --> C[📡 Enumeration]
+    C --> D[🧠 Analysis]
+    D --> E[💥 Exploitation]
+    E --> F[🚩 Verification]
+    F --> G[🛡️ Takeaways]
+```
+
+## 🧰 Arsenal
+
+<div align="center">
+
+![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Burp](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+</div>
+
+## 📜 TryHackMe Certificates
+
+| Certificate | Date | View |
+|:------------|:----:|:----:|
+| 🎖️ **Advent of Cyber 2025** <br/><sub>Completed 24 challenges</sub> | 26 Nov 2026 | [![View](https://img.shields.io/badge/%F0%9F%93%84-View-D00000?style=flat-square&labelColor=2A0000)](https://github.com/MR-R00TX/MR-R00TX/blob/main/certificates/thm-advent-of-cyber-2025.pdf) |
+| 🎖️ **Advent of Cyber 2024** <br/><sub>Completed 24 challenges</sub> | 17 Oct 2026 | [![View](https://img.shields.io/badge/%F0%9F%93%84-View-D00000?style=flat-square&labelColor=2A0000)](https://github.com/MR-R00TX/MR-R00TX/blob/main/certificates/thm-advent-of-cyber-2024.pdf) |
+| 🎖️ **Advent of Cyber 2023** | 8 Nov 2026 | [![View](https://img.shields.io/badge/%F0%9F%93%84-View-D00000?style=flat-square&labelColor=2A0000)](https://github.com/MR-R00TX/MR-R00TX/blob/main/certificates/thm-advent-of-cyber-2023.pdf) |
+| 🎖️ **Advent of Cyber 2022** <br/><sub>Basic cyber security knowledge</sub> | 17 Oct 2026 | [![View](https://img.shields.io/badge/%F0%9F%93%84-View-D00000?style=flat-square&labelColor=2A0000)](https://github.com/MR-R00TX/MR-R00TX/blob/main/certificates/thm-advent-of-cyber-2022.pdf) |
+| 🎖️ **Hacker Holidays: Byte Lotus Summer Breach** <br/><sub>Engagement</sub> | 11 Aug 2026 | [![View](https://img.shields.io/badge/%F0%9F%93%84-View-D00000?style=flat-square&labelColor=2A0000)](https://github.com/MR-R00TX/MR-R00TX/blob/main/certificates/thm-byte-lotus.pdf) |
+| 🎖️ **Downtime** | 30 Oct 2026 | [![View](https://img.shields.io/badge/%F0%9F%93%84-View-D00000?style=flat-square&labelColor=2A0000)](https://github.com/MR-R00TX/MR-R00TX/blob/main/certificates/thm-downtime.pdf) |
+
+## 📚 More Writeups
+
+> 🔗 Explore my other TryHackMe solutions: **[MR-R00TX/TryHackMe](https://github.com/MR-R00TX/TryHackMe)**
+
+## ⚠️ Rules of Engagement
+
+For **education** and **authorized labs** only. Never test a system without explicit permission.
+Flags are redacted, and writeups are shared in line with TryHackMe's writeup rules.
 
 ---
 
 <div align="center">
-  <p><strong>MR-R00TX</strong></p>
-  <p><em>Stay curious. Think like an attacker. Build like a defender.</em></p>
-  <sub>© 2026 MD.Munna · Security research & learning notes</sub>
+
+**⭐ If these notes help you, drop a star!**
+
+*Stay curious. Think like an attacker. Build like a defender.*
+
+<sub>© 2026 MD.Munna (MR-R00TX)</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:0a1a0a,100:000000&height=110&section=footer" width="100%" alt=""/>
+
 </div>
